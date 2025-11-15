@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vibescape Locations</title>
+
+<!-- Link to Google Fonts for Spicy Rice -->
+<link href="https://fonts.googleapis.com/css2?family=Spicy+Rice&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #faf8f4;
+    color: #2b2b2b;
+}
+a { text-decoration: none; color: inherit; }
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 60px;
+    background: #ffffffd9;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-links {
+    display: flex;
+    gap: 32px;
+    font-weight: 500;
+}
+.search-bar input {
+    padding: 8px 14px;
+    width: 220px;
+    border-radius: 24px;
+    border: 1px solid #ddd;
+}
+header .cta-login {
+    padding: 8px 18px;
+    border-radius: 24px;
+    background: #2a2a2a;
+    color: white;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    height: 55vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.hero-locations {
+    background: url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+}
+.hero::after{
+    content:"";
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.40);
+}
+.hero * { position: relative; z-index: 10; }
+.hero h1 {
+    font-size: 52px;
+    margin: 0;
+    font-weight: 800;
+    font-family: 'Spicy Rice', cursive; /* Apply Spicy Rice to hero title */
+}
+.hero p {
+    font-size: 18px;
+    margin-top: 12px;
+    max-width: 520px;
+}
+
+/* SECTION LAYOUT */
+.section-wrapper {
+    max-width: 1100px;
+    margin: 60px auto 40px;
+    padding: 0 24px;
+}
+.section-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: 'Spicy Rice', cursive; /* Apply Spicy Rice to section titles */
+}
+.section-sub {
+    font-size: 14px;
+    opacity: 0.75;
+    margin-bottom: 22px;
+}
+
+/* MOODBOARD GRID */
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+.mood-card {
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 18px 18px 20px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.07);
+    transition: 0.25s;
+    cursor: pointer;
+    overflow: hidden;          /* важно – да не излиза съдържание */
+}
+.mood-card:hover {
+    transform: translateY(-6px);
+}
+
+/* COLLAGE – FIXED */
+.mood-collage {
+    display: grid;
+    grid-template-columns: 2fr 1.4fr;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 16px;
+}
+.mood-main {
+    grid-row: 1 / 3;
+}
+.mood-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+}
+
+/* TEXT */
+.mood-location {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    font-family: 'Spicy Rice', cursive; /* Apply Spicy Rice to location titles */
+}
+.mood-line {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+.mood-desc {
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.85;
+}
+
+/* TAGS */
+.tag-row {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.tag {
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #111;
+    color: #fdfaf3;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #dadada;
+    padding: 32px 60px;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 60px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 950px){
+    header {
+        padding: 16px 20px;
+    }
+    .nav-links { display:none; }
+    .mood-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About us</a>
+        <a href="con.html">Contact</a>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" placeholder="Search stays...">
+    </div>
+
+    <a href="#" class="cta-login">Log in</a>
+</header>
+
+<section class="hero hero-locations">
+    <h1>Locations & mood boards</h1>
+    <p>
+        Three countries, three moods. Choose the board that matches the energy you want for your next stay.
+    </p>
+</section>
+
+<section class="section-wrapper">
+    <h2 class="section-title">Vibescape mood gallery</h2>
+    <p class="section-sub">
+        Each board is a snapshot of the real houses, food, and little rituals in that country.
+        Swap boards, swap vibes.
+    </p>
+
+    <div class="mood-grid">
+
+        <!-- BULGARIA -->
+        <div class="mood-card">
+            <div class="mood-collage">
+                <img class="mood-img mood-main" src="https://scontent-sof1-2.xx.fbcdn.net/v/t1.15752-9/581803623_2013723769472442_414847020338948575_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=0024fc&_nc_ohc=23OOEVWHTFMQ7kNvwHRFmC6&_nc_oc=AdkQpeT4F74hKQqN7kWyfGqnpVaknx3ZZMJFCTLGclAHyT5AAdaq4iZVO4cxXgKxGxY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sof1-2.xx&oh=03_Q7cD3wF8oXIuNbCC-viI-CTbbgY2mZoKH14QLSojzhiCMl0r3w&oe=69403304">
+                <img class="mood-img" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSQKp_121Eck9iChWSs2Xpg939m9CzU1G7L2JgPo3rMFOJk0w2OdRfZrok62-ckagb6HKNaHtm91kVQr7I7WWcZ5-Y&s=19">
+                <img class="mood-img" src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwGmU0vlYHJPdynA6EGXF-AS4KEUyh8c8XwbQ7cVdsMrZ_5NR2_0U8TP96UnvLUU0PQBAWvYerOWQAHv_x2R_x21QvJVQKMgU8ag7lwmI4uPb2jliBK6LWMDAAd2hd2YNEIiWQWoQ=w675-h390-n-k-no">
+                <img class="mood-img" src="https://media.discordapp.net/attachments/1439176414996860941/1439301078561853651/pexels-earano-1443384.jpg?ex=691a0516&is=6918b396&hm=bea67405c70af5dc35c80c1e957cb30b15832d5a80540a882a4d6bb04d17ccbf&=&format=webp&width=393&height=698">
+            </div>
+
+            <div class="mood-location">Bansko, Bulgaria</div>
+            <div class="mood-line">Mountain mornings & warm city nights</div>
+            <div class="mood-desc">
+                Wooden balconies, hand-woven textiles, fireplaces and long table dinners.
+                Think soft blankets, hot tea, and a plate of baked eggplant straight from the oven.
+            </div>
+
+            <div class="tag-row">
+                <span class="tag">Fireplace chats</span>
+                <span class="tag">Vintage ceramics</span>
+                <span class="tag">Baked eggplant</span>
+            </div>
+        </div>
+
+        <!-- FRANCE -->
+        <div class="mood-card">
+            <div class="mood-collage">
+                <img class="mood-img mood-main" src="https://scontent-sof1-1.xx.fbcdn.net/v/t1.15752-9/582009307_1595970497953143_2430245066255361344_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=0024fc&_nc_ohc=KAy7ij291g8Q7kNvwEYk2QU&_nc_oc=Adm3iLFwSso1CnbskXggSC4IN8nP5nUad_AD2F0AJUmBW47Y3NEZbxg1zfG4_n4ZKdA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sof1-1.xx&oh=03_Q7cD3wEwjy5OrPlY06oVhON8q0A_n4a2RsyvapHqv9FHSTTWYw&oe=69401009">
+                <img class="mood-img" src="https://webtours.bg/img/nice-web-tours-informacia-%D0%BD%D0%B8%D1%86%D0%B0-%D1%83%D0%B5%D0%B1-%D1%82%D1%83%D1%80%D1%81-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F.jpg">
+                <img class="mood-img" src="https://peika.bg/pictures/383_715_.jpg">
+            </div>
+
+            <div class="mood-location">Nice, France</div>
+            <div class="mood-line">Rooftop light & slow brunch energy</div>
+            <div class="mood-desc">
+                Soft linen sheets, balcony views, coffee in real cups and ratatouille that tastes like a movie scene.
+                Perfect for girls’ trips, content days and late talks on tiny terraces.
+            </div>
+
+            <div class="tag-row">
+                <span class="tag">Rooftop sunsets</span>
+                <span class="tag">Ratatouille nights</span>
+                <span class="tag">Polaroid corners</span>
+            </div>
+        </div>
+
+        <!-- SRI LANKA -->
+        <div class="mood-card">
+            <div class="mood-collage">
+                <img class="mood-img mood-main" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRMI7vY6QoaBtnkYYdJgkyc6x2ZHs8AP4yblNW_hYRKZgUO4OJJpp06k9H7WzMO9Vud9grRVElyCaIN4Cq8DplYd1k&s=19">
+                <img class="mood-img" src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzY3gLA_jcWzcBooZm6m1iSVJni-D0Q9pJdVtNOji4Ht36MMTC3w5x3CHaTN2lkTEGpYR7Qb565EDMj19luWqOWtHg9h3U0OvdnRZgpAl_avttaFSBIBL66sO_ux49pnmM8PHAe=w675-h390-n-k-no">
+                <img class="mood-img" src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcRX524mL3jvISyiWDsi8u7pyl3dDTypBn12lQEM6GsSR67KhrKrpef-P20dsjAFVhoU-d34-dz-mtlTDz2pY3aH1CA&s=19">
+            </div>
+
+            <div class="mood-location">Kandy, Sri Lanka</div>
+            <div class="mood-line">Ocean air & spicy midnight snacks</div>
+            <div class="mood-desc">
+                Barefoot patios, palm shadows, hammocks and the smell of tea and sea salt.
+                Brinjal curry in the evening, stars above the pool and playlists on low volume.
+            </div>
+
+            <div class="tag-row">
+                <span class="tag">Barefoot mornings</span>
+                <span class="tag">Brinjal curry</span>
+                <span class="tag">Poolside journaling</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 Vibescape International Stays – Pick your mood, then pick your stay.
+</footer>
+
+</body>
+</html>
